@@ -1,0 +1,8 @@
+{
+  "name": "Avado Tech Promo Video Studio",
+  "description": "40-second 9:16 Bangla promotional motion-graphics video studio for Avado Tech with Gemini Bangla voiceover, background music, and embedded product demo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
